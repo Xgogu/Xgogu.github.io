@@ -1,0 +1,31 @@
+/* Personal additions to AcademicPages; inherited variables support dark mode. */
+.profile-kicker, .research-label { color: var(--global-text-color); font-size: .75em; letter-spacing: .07em; }
+.profile-kicker { margin-bottom: 1.4em !important; }
+.page__content { line-height: 1.75; }
+.page__footer { position: relative; bottom: auto; }
+.page__content h2 { margin-top: 2.2em; }
+.page__content h3 { line-height: 1.45; margin: .35em 0 .55em; }
+.profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: .7em 1.3em; margin: 1.6em 0 2.3em; font-size: .85em; }
+.profile-links a { text-decoration: none; padding: .35em 0; }
+.profile-links .profile-link-primary { color: var(--global-bg-color); background: var(--global-text-color); border-radius: 5px; padding: .55em 1em; }
+.research-entry { border-left: 3px solid var(--global-base-color); padding: .2em 0 .2em 1.2em; margin: 1.7em 0; }
+.research-entry p:last-child, .experience-entry p:last-child { margin-bottom: .3em; }
+.paper-list { padding-left: 0; list-style: none; }
+.paper-entry { padding: 1.2em 0; border-bottom: 1px solid var(--global-border-color); }
+.paper-entry h3 { font-size: 1.05em; }
+.paper-authors { font-size: .85em !important; margin-bottom: .5em !important; }
+.paper-venue { font-size: .85em !important; margin-bottom: 0 !important; }
+.paper-status { font-weight: 700; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: .5em 1em; flex-wrap: wrap; }
+.entry-heading h3 { margin-top: 0; }
+.entry-period, .entry-advisor { font-size: .8em !important; }
+.entry-period { white-space: nowrap; }
+.experience-entry { padding: 1em 0; }
+.open-source-entry { padding: 1.2em; border: 1px solid var(--global-border-color); border-radius: 6px; }
+.role-label { font-size: .75em; padding: .15em .7em; border: 1px solid var(--global-border-color); border-radius: 4px; }
+.author__avatar img { border-radius: 10px; }
+.page__content a { overflow-wrap: anywhere; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--global-base-color); outline-offset: 4px; }
+@media (min-width: 1024px) { .page { padding-right: 2.5%; } }
+@media (max-width: 767px) { .page__title { line-height: 1.2; } .entry-period { white-space: normal; } .research-entry { padding-left: .8em; } }
+@media print { .masthead, .sidebar, .page__footer, .page__meta, .profile-links { display: none !important; } .page { width: 100% !important; padding: 0 !important; } .paper-entry, .experience-entry { break-inside: avoid; } }

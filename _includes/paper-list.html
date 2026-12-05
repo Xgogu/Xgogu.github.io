@@ -1,0 +1,12 @@
+{% assign papers = site.data.papers | where: "group", include.group %}
+<ol class="paper-list">
+{% for paper in papers %}
+  <li class="paper-entry">
+    <span class="research-label">{{ paper.topic }}</span>
+    <h3>{{ paper.title }}</h3>
+    {% if paper.authors %}<p class="paper-authors">{{ paper.authors | replace: 'Yonghang Chen', '<strong>Yonghang Chen</strong>' }}</p>{% endif %}
+    {% if paper.summary %}<p>{{ paper.summary }}</p>{% endif %}
+    <p class="paper-venue">{% if paper.venue %}{{ paper.venue }} · {% endif %}<span class="paper-status">{{ paper.status }}</span></p>
+  </li>
+{% endfor %}
+</ol>

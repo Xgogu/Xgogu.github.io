@@ -1,0 +1,24 @@
+[
+  {
+    "organization": "Embodied Safety Lab, Ant Group",
+    "period": "March 2026 – Present",
+    "description": "Research on Tactile-WAM for contact-rich manipulation. Studying asymmetric attention that blocks video queries from attending to tactile keys while retaining action access to touch, contact-state proxies derived from tactile optical flow, and contact-change-aware attention. Also working on safety-oriented embodied data that incorporates contact states and manipulation constraints."
+  },
+  {
+    "organization": "Subjectivity & Interactivity Team, Alibaba",
+    "period": "July 2026 – Present",
+    "description": "Contributing to InteractEval, investigating interaction as a direction for model evolution beyond response-level evaluation. Reconstructing evidence-supported participant states and causal event chains from language, updating states with new evidence, and developing a six-level rubric spanning passive execution, adaptation, and proactive progress."
+  },
+  {
+    "organization": "CoAI Lab",
+    "period": "June 2024 – February 2025",
+    "advisor": "Prof. Minlie Huang",
+    "description": "Research on Seeker, a multi-agent framework for code security, quality, and exception handling in real repositories. Studied collaboration among Scanner, Detector, Predator, Ranker, and Handler agents to improve vulnerable-code detection, exception identification, and handling strategies."
+  },
+  {
+    "organization": "IIP Innovation Base / XbotPark",
+    "period": "September 2023 – May 2024",
+    "advisor": "Prof. Zexiang Li",
+    "description": "Intelligent hardware research combining machine perception, control, and product prototyping for staple-food processing and quantitative control. Participated in four patent applications covering rice-milling circulation and integrated milling–cooking systems. The project secured RMB 500,000 in funding for prototyping and early commercialization."
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "GroundEvolve",
+    "area": "3D Grounding / Recursive Self-Improvement",
+    "description": "Model–harness co-evolution for 3D visual grounding. Point clouds and 3D semantic scene graphs provide structured inputs; ScanRefer evaluation diagnoses weaknesses and guides data generation, verification, and task scheduling. Verified model-generated data updates the model, which then informs subsequent harness improvements."
+  },
+  {
+    "title": "RobotData Harness",
+    "area": "Synthetic Demonstrations / Object-Centric Interaction",
+    "description": "Connecting affordances, egocentric video, grasp planning, and simulation to robot-executable demonstrations. RoboWeave orchestrates tasks using affordance and workspace constraints; InteraForge extracts object interaction trajectories from video and adapts them to heterogeneous end effectors. RoboWeave is evaluated on eight tasks and four robot embodiments, including real–sim–real policy transfer."
+  },
+  {
+    "title": "VLA & Tactile World Models",
+    "area": "Contact-Rich Manipulation / Embodied Safety",
+    "description": "Studying how vision, language, and touch support contact-rich manipulation. Work with Ant Group explores tactile asymmetric attention and contact-change signals in world action models, alongside agent-guided LEGO assembly that connects construction planning, manipulation skills, and synthetic demonstrations for VLA learning."
+  }
+]

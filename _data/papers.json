@@ -1,0 +1,62 @@
+[
+  {
+    "title": "LEGO-World: Building Large-Scale Brick Worlds with Human-Inspired Planning",
+    "authors": "Yonghang Chen, Kaixiang Huang, Bingye He, Zhiyang Zhong, Zhiyu Zhang, Junjie Zhu, Lining You, Siyu Wu, Jingru Yang, Jin Wang, Guodong Lu",
+    "venue": "AAAI 2027",
+    "status": "Accepted",
+    "group": "published",
+    "topic": "Construction / Reinforcement Learning"
+  },
+  {
+    "title": "Collision-Aware MPCC Integrated with Neural Augmentation for Quadrotor Trajectory Tracking",
+    "authors": "Chuanqi Hu, Jin Wang, Yikai Chen, Yonghang Chen, Zhi Zheng, Jun Meng, Guodong Lu",
+    "venue": "IEEE International Conference on Mechatronics (ICM), 2025",
+    "status": "Published",
+    "group": "published",
+    "topic": "Quadrotor Control"
+  },
+  {
+    "title": "Tactile-WAM: Touch-Aware World Action Model with Tactile Asymmetric Attention",
+    "authors": "Siyu Wu, Linjing You, Junjie Zhu, Yaozu Liu, Yonghang Chen, Kaixiang Huang, Jituo Li, Jialu Zhang, Chonghao Zhang, Jian Liu, Weiqiang Wang, Hengshuo Chu, Qi Li, Hengshuang Zhao",
+    "venue": "CVPR",
+    "status": "Submitted",
+    "group": "submitted",
+    "topic": "Tactile World Action Models"
+  },
+  {
+    "title": "RoboWeave: Extensible Affordance-Grounded Task Orchestration for Autonomous Manipulation Data Generation",
+    "venue": "IEEE Robotics and Automation Letters (RA-L)",
+    "status": "Submitted",
+    "group": "submitted",
+    "topic": "Synthetic Manipulation Data"
+  },
+  {
+    "title": "InteraForge: Object interaction trajectories for manipulation data generation across heterogeneous end effectors",
+    "venue": "Science China Information Sciences (SCIS)",
+    "status": "Submitted",
+    "group": "submitted",
+    "topic": "Egocentric Video / Object Interaction"
+  },
+  {
+    "title": "GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?",
+    "authors": "Qifeng Zhang, Kaixiang Huang, Heng Dong, Huang Fang, Junting Chen, Junjie Zhu, Yonghang Chen, Zhiyu Zhang, Wei Li",
+    "venue": "ByteDance technical report",
+    "status": "Technical Report",
+    "group": "ongoing",
+    "topic": "Spatial Vision–Language Models"
+  },
+  {
+    "title": "GroundEvolve",
+    "summary": "Model–harness co-evolution for 3D visual grounding.",
+    "status": "Ongoing Research",
+    "group": "ongoing",
+    "topic": "Recursive Self-Improvement / 3D VLM"
+  },
+  {
+    "title": "Cognizer",
+    "summary": "Model evolution through cognitive patterns, adaptive reasoning, and experience reuse.",
+    "status": "Ongoing Research",
+    "group": "ongoing",
+    "topic": "Model Evolution"
+  }
+]
